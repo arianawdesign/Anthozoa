@@ -1,4 +1,8 @@
 # Anthozoa
+- [x] Create five additional gameplay-focused mockups, including laptop browser, keyboard overlay, and hero MVP views.
+- [x] Remove the Anthozoa logo from all delivered images, including the first five mockups.
+- [ ] Render the approved 18-second silent Fagatele Bay query animation: query, run, four matching rows, sonar highlights, survey verified.
+- [ ] Publish only after media completion, using the Lovable URL slug anthozoa.
 - [x] Rename the fictional mentor to Dr. Ariana White throughout the game.
 - [x] Refine the display toward the supplied CRT reference.
 - [x] Add optional AI Gateway hints for all four missions and verify them (16 tests, all four live AI hints, restoration and save reload passed).

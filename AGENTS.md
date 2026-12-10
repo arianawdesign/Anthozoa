@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Game architecture
+- Keep game state and SQL validation in browser-safe reef modules; the single-player training simulation needs no server or account.
+- Load the SQL engine only on query execution and create an isolated read-only catalog per query to avoid SSR runtime dependencies and cross-session state.
+- Store game saves in explicit browser-local slots as requested; never write browser storage during SSR or render.
+- Keep simulated training conditions distinct from uploaded source observations so fictional reef metrics are never presented as NOAA measurements.

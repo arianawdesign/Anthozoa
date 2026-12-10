@@ -35,3 +35,4 @@ use the editor.
 - Import AlaSQL's browser distribution explicitly rather than its package root; the root's Node/default export includes unsupported React Native filesystem dependencies in the deployment bundle.
 - Store game saves in explicit browser-local slots as requested; never write browser storage during SSR or render.
 - Keep simulated training conditions distinct from uploaded source observations so fictional reef metrics are never presented as NOAA measurements.
+- Optional mission hints use a server function with fixed validated mission inputs and coalesced cached Gateway responses; this keeps credentials private and prevents arbitrary prompt spending while gameplay stays local.

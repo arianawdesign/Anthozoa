@@ -22,7 +22,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Build
-        run: npm run build -- --base=/anthozoa/
+        run: npm run build -- --base=/Anthozoa/
       - name: Prepare SPA fallback pages
         run: |
           cp .output/public/_shell.html .output/public/index.html
